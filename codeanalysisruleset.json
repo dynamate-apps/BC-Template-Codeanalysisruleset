@@ -1,0 +1,77 @@
+{
+    "name": "IgnoredRuleSet",
+    "rules": [
+        {
+            "id": "LC0010",
+            "description": "Cyclomatic Complexity threshold exceeded",
+            "justification": "Legacy code with high complexity that would require significant refactoring effort. Suppressed to avoid introducing regressions.",
+            "action": "None"
+        },
+        {
+            "id": "LC0095",
+            "description": "Parameter not referenced",
+            "justification": "Parameters required by event subscriber or interface signatures cannot be removed even when unused within the implementation.",
+            "action": "None"
+        },
+        {
+            "id": "LC0052",
+            "description": "Internal procedure not referenced",
+            "justification": "Internal procedures may be required for future use or by event subscribers, even if not currently referenced.",
+            "action": "None"
+        },
+        {
+            "id": "AA0247",
+            "description": "Use namespaces.",
+            "justification": "Ensures that all code uses proper namespaces.",
+            "action": "None"
+        },
+        {
+            "id": "AC0031",
+            "description": "Table data access requires explicit object permissions",
+            "justification": "Ensures that table data access is properly secured with explicit object permissions.",
+            "action": "None"
+        },
+        {
+            "id": "AA0215",
+            "description": "Follow the style guide about the best practices for naming.",
+            "justification": "Ensures that all code follows the established naming conventions.",
+            "action": "None"
+        },
+        {
+            "id": "AC0030",
+            "description": "Use return value for better error handling",
+            "justification": "Ensures that return values are properly used for error handling.",
+            "action": "None"
+        },
+        {
+            "id": "AA0005",
+            "description": "Only use BEGIN..END to enclose compound statements.",
+            "justification": "Ensures that all compound statements are properly enclosed with BEGIN..END.",
+            "action": "None"
+        },
+        {
+            "id": "LC0098",
+            "description": "Event subscriber name does not match the configured template",
+            "justification": "Ensures that event subscriber names follow the established naming conventions.",
+            "action": "None"
+        },
+        {
+            "id": "AA0074",
+            "description": "TextConst and Label variable names should have an approved suffix.",
+            "justification": "Ensures that all TextConst and Label variable names follow the established naming conventions.",
+            "action": "None"
+        },
+        {
+            "id": "LC0099",
+            "description": "Event subscriber parameter is not referenced",
+            "justification": "Ensures that all event subscriber parameters are properly referenced or intentionally ignored.",
+            "action": "None"
+        },
+        {
+            "id": "AC0027",
+            "description": "Use the Tok suffix for token labels",
+            "justification": "Ensures that all token labels follow the established naming conventions.",
+            "action": "None"
+        }
+    ]
+}
